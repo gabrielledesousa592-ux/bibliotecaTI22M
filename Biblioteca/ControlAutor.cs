@@ -24,5 +24,33 @@ namespace Biblioteca
         {
             Console.WriteLine(autor.Imprimir());
         }//fim do imprimir
+
+        public void atualizar (int opcao,string dado)
+        {
+            switch (opcao)
+            {
+                case 1:
+                    this.autor.ModificarNome = dado;
+                    Console.WriteLine ("Nome atualizado com sucesso!");
+                    break;
+                    case 2:
+                    this.autor.ModificarNacionalidade= dado;
+                    Console.WriteLine("nacionalidade atualizada ocm sucesso!");
+                    break;
+                    default: Console.WriteLine("opçao nao é validade!");
+                    break;
+
+
+
+
+            }//fim do escolha 
+                
+
+
+
+
+
+
+        }//fim do metodo atualizar
     }//fim da classe
 }//fim do projeto
